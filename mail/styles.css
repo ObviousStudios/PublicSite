@@ -1,0 +1,86 @@
+.emailContentInput {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    width: 100%;
+}
+
+.emailContent {
+    width: calc(100% - 8px);
+    height: 15em;
+    resize: none;
+}
+
+.center {
+    width: min(calc(100% - 16px), 45em);
+}
+
+
+.checkboxHolder {
+    display: flex;
+    vertical-align: middle;
+}
+
+.checkboxHolder > label {
+    margin-top: 0.15em;
+}
+
+.longLeft {
+    width: min(calc(100% - 16px), 45em);
+    display: grid;
+    grid-template-columns: 1fr auto;
+}
+
+.longLeft > label {
+    padding-left: 1em;
+    text-align: left;
+}
+
+.longRight {
+    width: min(calc(100% - 16px), 45em);
+    display: grid;
+    grid-template-columns: auto 1fr;
+}
+
+.longRight > label {
+    margin-right: 16px;
+    text-align: left;
+}
+
+.emailWarning {
+    --verification-border: var(--invalid);
+    --verification-color: rgb(from var(--verification-border) r g b / 50%);
+
+    color: var(--dark-1);
+
+    border: 2px solid var(--verification-border);
+    border-radius: 8px;
+
+    background-color: var(--verification-color);
+    padding: 8px;
+    opacity: 0%;
+
+    user-select: none;
+    pointer-events: none;
+}
+
+@keyframes emailWarning {
+    0% { opacity: 0%; }
+    5%, 80% { opacity: 100%; }
+    100% { opacity: 0%; }
+}
+
+@media screen and (max-width: 600px) {
+    .longLeft,
+    .longRight {
+        grid-template-columns: auto;
+        grid-template-rows: 1fr auto;
+    }
+
+    .longLeft > label,
+    .longRight > label {
+        padding-left: 0em;
+        text-align: center;
+    }
+}

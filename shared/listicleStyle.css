@@ -1,0 +1,93 @@
+.list-holder {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.list-item-shell {
+    background: var(--text-1);
+
+    aspect-ratio: 3/2;
+    height: auto;
+
+    margin: 4px;
+
+    animation: appear 500ms;
+    animation-delay: calc(250ms * var(--id));
+    animation-fill-mode: forwards;
+
+    transform: translate(0%, -50%) scaleY(0%) translate(0%, 50%);
+}
+
+.list-item-container {
+    background: var(--image);
+    background-size: 100% auto;
+    background-position: center center;
+    
+    width: 100%;
+    height: 100%;
+
+    animation: appear 750ms;
+    animation-delay: calc((250ms * var(--id)) + 100ms);
+    animation-fill-mode: forwards;
+
+    transform: translate(0%, -50%) scaleY(0%) translate(0%, 50%);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+}
+
+.list-item-name {
+    background: var(--background-2);
+
+    margin: 0px;
+    padding: 4px;
+
+    vertical-align: middle;
+    font-size: large;
+
+    transform: scaleY(0%);
+
+    transition: 100ms transform;
+
+    pointer-events: none;
+}
+
+.list-item-container:hover > .list-item-name { transform: scaleY(100%); }
+
+@keyframes appear {
+    0% {
+        transform: translate(0%, -50%) scaleX(100%) scaleY(0%) translate(0%, 50%);
+    }
+
+    100% {
+        transform: translate(0%, -50%) scaleX(100%) scaleY(100%) translate(0%, 50%);
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .list-holder { grid-template-columns: 1fr 1fr; }
+}
+
+
+@media screen and (max-width: 450px) {
+    .list-item-container { align-items: start; }
+    .list-holder { grid-template-columns: 1fr; }
+
+    @keyframes appear {
+        0% {
+            transform: translate(-50%, 0%) scaleX(0%) scaleY(100%) translate(50%, 0%);
+        }
+
+        100% {
+            transform: translate(-50%, 0%) scaleX(100%) scaleY(100%) translate(50%, 0%);
+        }
+    }
+}
+
+@media (pointer:none), (pointer: coarse) {
+    .list-item-container > .list-item-name { transform: scaleY(100%); }
+    .list-item-container:hover > .list-item-name { transform: scaleY(100%); }
+}

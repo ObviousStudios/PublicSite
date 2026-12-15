@@ -1,0 +1,103 @@
+.stuffGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.stuffGrid > a {
+    user-select: none;
+    
+    --slide-x: 1;
+    --slide-y: 1;
+
+    margin: 0px;
+    padding: 1em;
+
+    font-weight: bolder;
+    font-style: italic;
+    text-shadow: 
+        var(--dark-1) 0px 0px 0.5em,
+        var(--dark-1) 0px 0px 0.5em,
+        var(--dark-1) 0px 0px 0.5em,
+        var(--dark-1) 0px 0px 0.5em,
+        var(--dark-1) 0px 0px 0.5em,
+        var(--dark-1) 0px 0px 0.5em,
+        var(--dark-1) 0px 0px 0.5em,
+        var(--dark-1) 0px 0px 0.5em,
+        var(--dark-1) 0px 0px 0.5em,
+        var(--dark-1) 0px 0px 0.5em;
+
+    /* Cool background stuff */
+    background: var(--light-1) var(--image);
+    background-size: 100% auto;
+    background-blend-mode: var(--color-blend-mode);
+    background-position: calc(var(--slide-x) * ((var(--timer) * 5px) + (var(--scroll-x) * 0.1px))) 
+                         calc(var(--slide-y) * ((var(--timer) * 5px) + (var(--scroll-y) * -0.1px)));
+    
+    color: var(--light-1);
+
+    transition: 250ms background, 1000ms text-shadow, 500ms color;
+}
+
+.stuffGrid > a:hover {
+    background: var(--dark-2) var(--image);
+    background-position: calc(var(--slide-x) * ((var(--timer) * 5px) + (var(--scroll-x) * 0.1px)) - (100px * var(--slide-x))) 
+                         calc(var(--slide-y) * ((var(--timer) * 5px) + (var(--scroll-y) * -0.1px)) - (100px * var(--slide-y)));
+
+    color: var(--dark-2);
+    text-shadow: 
+        var(--light-1) 0px 0px 0.1em,
+        var(--light-1) 0px 0px 0.1em,
+        var(--light-1) 0px 0px 0.1em,
+        var(--light-1) 0px 0px 0.1em,
+        var(--light-1) 0px 0px 0.1em,
+        var(--light-1) 0px 0px 0.1em,
+        var(--light-1) 0px 0px 0.1em,
+        var(--light-1) 0px 0px 0.1em;
+}
+
+.stuffGrid > a:active {
+    background: var(--dark-1) var(--image);
+    background-position: calc(var(--slide-x) * ((var(--timer) * 5px) + (var(--scroll-x) * 0.1px)) - (110px * var(--slide-x))) 
+                         calc(var(--slide-y) * ((var(--timer) * 5px) + (var(--scroll-y) * -0.1px)) - (110px * var(--slide-y)));
+    
+    color: var(--light-1);
+
+    transition: 0ms background, 0ms color;
+}
+
+.stuffGrid > a:nth-child(1) { border-top-left-radius: 16px; }
+.stuffGrid > a:nth-child(2) { border-top-right-radius: 16px; }
+.stuffGrid > a:nth-child(3) { border-bottom-left-radius: 16px; }
+.stuffGrid > a:nth-child(4) { border-bottom-right-radius: 16px; }
+
+@media screen and (min-width: 600px) {
+    .stuffGrid {
+        padding-left: max(calc(50% - 400px), 0px);
+        padding-right: max(calc(50% - 400px), 0px);
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .stuffGrid {
+        grid-template-columns: 1fr;
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+
+    .stuffGrid > a:nth-child(2),
+    .stuffGrid > a:nth-child(3) { border-radius: 0px; }
+
+    .stuffGrid > a:nth-child(1) { 
+        border-top-left-radius: 16px; 
+        border-top-right-radius: 16px; 
+    }
+    .stuffGrid > a:nth-child(4) {
+        border-bottom-left-radius: 16px;
+        border-bottom-right-radius: 16px;
+    }
+}
+
+.logoBig {
+    height:75vmin;
+    filter: drop-shadow(0px 0px 8px var(--text-1));
+}

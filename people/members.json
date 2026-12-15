@@ -1,0 +1,16 @@
+{
+    "present": [
+        { "name": "David Clevenger", "role": "Lead Programmer, Writer, Founder", "icon": "oac.png"},
+        { "name": "JustBraydxn", "role": "Artist. Co-Founder, Social-Media Lead"}
+    ],
+    "past": [
+        { "name": "William C.", "role": "Writer"},
+        { "name": "Hunter G.", "role": "Writer", "icon": "hunter.png"},
+        { "name": "Colton H.", "role": "Writer", "icon": "colton.png"}
+    ],
+    "collaborators": [
+        { "name": "CorbOnTheCob", "role": "Musician, Vocal-Artist, Co-Founder", "icon": "corb.png"},
+        { "name": "DizzyAwe", "role": "Musician", "icon": "dizzy.png"},
+        { "name": "Akira Kimo", "role": "Video Editor", "icon": "kimo.png"}
+    ]
+}

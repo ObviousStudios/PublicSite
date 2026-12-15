@@ -1,0 +1,11 @@
+[
+    { "name": "Arderephobia Rekindled", "intName": "arderephobiaRekindled", "releaseDate": "Fall 2026" },
+    { "name": "Arderephobia", "intName": "arderephobia", "releaseDate": "7/19/2024" },
+    { "name": "Super Dungeonite", "intName": "superDungeonite", "releaseDate": "3/16/2024" },
+    { "name": "Dungeonite", "intName": "dungeonite", "releaseDate": "1/25/2024" },
+    { "name": "In the Field of the Damned", "intName": "inTheFieldOfTheDamned", "releaseDate": "1/25/2023" },
+    { "name": "The Arcade Machine", "intName": "theArcadeMachine", "releaseDate": "6/12/2022" },
+    { "name": "Zen Sweeper PM", "intName": "zenSweeper", "releaseDate": "6/1/2024" },
+    { "name": "Coffee Making Simulator", "intName": "coffeeMakingSimulator", "releaseDate": "5/4/2021" },
+    { "name": "Wait for the Bus Simulator", "intName": "waitForTheBusSimulator", "releaseDate": "8/20/2020" }
+]

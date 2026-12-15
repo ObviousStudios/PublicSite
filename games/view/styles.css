@@ -1,0 +1,109 @@
+.screenshots {
+    display: flex;
+
+    overflow-x: scroll;
+    overflow-y: hidden;
+    
+    padding: 8px;
+
+    background: var(--background-2);
+}
+
+.screenshot {
+    cursor: pointer;
+
+    max-height: 25vh;
+    margin: 4px;
+
+    /* kewl vfx */
+    transform: rotate(0deg) translate(0%, 0%);
+    filter: drop-shadow(0px 0px 0px var(--dark-1));
+    z-index: 0;
+
+    transition: 250ms transform, 250ms filter;
+}
+
+.screenshot:hover {
+    /* kewler vfx */
+    filter: drop-shadow(
+        calc(-1vh * sin(var(--timer) * 25.5deg))
+        calc(-1vh * cos(var(--timer) * 13.4deg)) 
+        4px var(--text-1)
+    );
+
+    transform: 
+        scale(1.1)
+        rotate(calc(3deg * sin(var(--timer) * 10.53deg)))
+        translate(
+            calc(1vh * sin(var(--timer) * 25.5deg)),
+            calc(1vh * cos(var(--timer) * 13.4deg))
+        );
+    z-index: 1;
+}
+
+.screenshot:active {
+    /* wowzeraza vfx */
+    filter: drop-shadow(0px 0px 32px var(--text-1)
+    );
+
+    transform: scale(0.6) rotate(0deg) translate(0%, 0%);
+    z-index: 0;
+    transition: 0ms transform, 0ms filter;
+}
+
+.screenshot-viewer {
+    top: 0px;
+    left: 0px;
+    width: 100vw;
+    height: 100vh;
+
+    position: fixed;
+
+    background: var(--background-3);
+
+    display: grid;
+    grid-template-rows: 2.5em calc(100vh - 2.5em);
+
+    z-index: 10000;
+
+    animation: 500ms fadeIn;
+}
+
+.screenshot-top { 
+    background: var(--background-1);
+    
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.screenshot-top > button {
+    height: 100%;
+    aspect-ratio: 1;
+}
+
+.screenshot-holder {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 8px;
+    width: calc(100vw - 16px);
+    height: calc(100vh - 2.5em - 16px);
+}
+
+.screenshot-holder > img {
+    object-fit: cover;
+    
+    max-width: 100%; max-height: 100%;
+    min-width: 80vmin; min-height: 80vmin;
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0%;
+    }
+    100% {
+        opacity: 100%;
+    }
+}

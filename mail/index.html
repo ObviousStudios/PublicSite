@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obvious Studios : Mail</title>
+    <link rel="stylesheet" href="../styles.css"></link>
+    <link rel="stylesheet" href="../home.css"></link>
+    <link rel="stylesheet" href="styles.css"></link>
+</head>
+<body>
+    <section>
+        <h1>Mail us!</h1>
+        <h3>Want to E-Mail us? then do it in style!</h3>
+        <div class="emailContentInput">
+            <div class="longRight"><label>From : </label><input type="email" id="email"></input></div>
+            <div class="longRight"><label>Subject : </label><input type="text" id="subject"></input></div>
+
+            <div class="center"><textarea class="emailContent" id="content"></textarea></div>
+            <div class="longLeft"><label id="length">0/8192</label><button id="send">Send</button></div>
+            <div class="checkboxHolder"><input type="checkbox" id="goodToShow"></input><label>Allow in Videos?</label></div>
+        </div>
+        <h2 class="emailWarning" id="emailWarning"></h2>
+    </section>
+    <script src="../pageHelper.js"></script>
+    <script src="../critterManager.js"></script>
+    <script src="mailHelper.js"></script>
+    <obvious-footer></obvious-footer>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obvious Studios!</title>
+    <link rel="stylesheet" href="styles.css"></link>
+    <link rel="stylesheet" href="home.css"></link>
+</head>
+<body>
+    <section>
+        <canvas class="logoBig" id="logoBig" width="480" height="480"></canvas>
+        <h3>Ok Games, Ok Programs, Ok People</h3>
+        
+        <h2>Our Mission</h2>
+        <p>
+            We want to bring games that are hopefully fun,
+            software that is hopefully good,
+            and libraries that are useful for free, or at a cheap price.
+        </p>
+        <h2>Our stuff</h2>
+        <div class="stuffGrid">
+            <a href="games/" style="--image: url(images/Games.png)">Games</a>
+            <a href="tools/" style="--image: url(images/Tools.png); --slide-x: -1;">Tools</a>
+            <a href="people/" style="--image: url(images/People.png); --slide-y: -1;">People</a>
+            <a href="news/" style="--image: url(images/News.png); --slide-x: -1; --slide-y: -1;">News</a>
+        </div>
+    </section>
+    <script src="pageHelper.js"></script>
+    <script src="critterManager.js"></script>
+    <script src="code/bigLogo.js"></script>
+    <obvious-footer></obvious-footer>
+</body>
+</html>

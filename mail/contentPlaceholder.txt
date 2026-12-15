@@ -1,0 +1,7 @@
+Place your email here! [Markdown is supported]
+
+# Headers are made with hashtags
+- Lists also work using the dash
+You can make text **bold**, *italic*, or ***both***
+You can add links [like this!](https://example.com)
+And images ![Like this](https://example.com/image.png)

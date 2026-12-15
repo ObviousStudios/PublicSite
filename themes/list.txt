@@ -1,0 +1,8 @@
+light
+dark
+latte
+coffee
+copper
+sigil
+pink
+maroon

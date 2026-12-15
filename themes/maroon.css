@@ -1,0 +1,26 @@
+body {
+    --background-1: #130b11;
+    --background-2: #2b1b22;
+    --background-3: #361728;
+
+    --text-1: #fad8ff;
+    --text-2: #cca2df;
+    --text-3: #cca2df99;
+
+    --link: #0099ff;
+    --link-hover: #6fd6ff;
+    --link-click: #afd8ff;
+    --link-visited: #0099ff;
+
+    --invalid: #ff9075;
+
+    --dark-1: var(--background-1);
+    --dark-2: var(--background-3);
+    --light-1: var(--text-1);
+    --light-2: var(--text-2);
+
+    --color-blend-mode: multiply;
+
+    --person-icon-blend-mode: difference;
+    --person-icon-filter: invert(100%) blur(0px);
+}

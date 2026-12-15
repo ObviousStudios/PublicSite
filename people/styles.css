@@ -1,0 +1,105 @@
+.person-shell {
+    margin: 4px;
+    
+    transform: scaleX(0%) scaleY(0%);
+    overflow: hidden;
+    background-color: var(--text-1); 
+    
+    animation: appear 500ms;
+    animation-delay: calc(250ms * var(--id));
+    animation-fill-mode: forwards;
+}
+
+.person-container {
+    transform: scaleX(0%);
+    background-color: var(--background-2);
+    overflow: hidden;
+
+    animation: appear 750ms;
+    animation-delay: calc((250ms * var(--id)) + 100ms);
+    animation-fill-mode: forwards;
+
+    display: grid;
+    grid-template-columns: auto 1fr;
+}
+
+.person-icon {
+    width: 5em;
+    height: auto;
+    aspect-ratio: 1;
+
+    background: var(--background-2) var(--image);
+    background-size: 100% auto;
+    background-blend-mode: var(--person-icon-blend-mode);
+    image-rendering: pixelated;
+    filter: var(--person-icon-filter);
+}
+
+.person-info {
+    text-align: left;
+
+    display: grid;
+    grid-template-rows: auto auto;
+}
+
+.person-info > h3 { margin: 2px; }
+.person-info > p { margin: 2px; }
+
+@keyframes appear {
+    0% {
+        transform: translate(-50%, 0%) scaleX(0%) translate(50%, 0%);
+    }
+
+    100% {
+        transform: translate(-50%, 0%) scaleX(100%) translate(50%, 0%);
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .people-holder {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+    .person-icon {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1;
+
+        background: var(--background-2) var(--image);
+        background-size: 100% auto;
+        background-blend-mode: var(--person-icon-blend-mode);
+        image-rendering: pixelated;
+        filter: var(--person-icon-filter);
+    }
+
+    .person-container {
+        width: 100%;
+        height: 100%;
+
+        display: grid;
+        grid-template-rows: auto 1fr;
+        grid-template-columns: 100%;
+        justify-content: center;
+    }
+
+    .person-info { 
+        text-align: center;
+    }
+
+    @keyframes appear {
+        0% {
+            transform: translate(0%, -50%) scaleY(0%) translate(0%, 50%);
+        }
+
+        100% {
+            transform: translate(0%, -50%) scaleY(100%) translate(0%, 50%);
+        }
+    }
+}
+
+@media screen and (max-width: 300px) {
+    .people-holder {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+}
