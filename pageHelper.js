@@ -102,7 +102,15 @@
 
         //Set MOTD text
         MOTDP = header.getElementsByClassName("headerMOTD")[0];
-        fetch("_QOTD").then(res => res.text()).then(text => MOTDP.innerText = text);
+        fetch(`${elementRoot}/motd.txt`).then(res => res.text()).then(text => {
+            const splitMOTD = text.split("\n");
+
+            //Just make 100% sure we don't go OOB
+            MOTDP.innerText = splitMOTD[Math.min(Math.floor(Math.random() * splitMOTD.length), splitMOTD.length - 1)];
+        });
+        
+        //Obsolete code from our private WIP webserver
+        //fetch("_QOTD").then(res => res.text()).then(text => MOTDP.innerText = text);
 
         //Remove the doner
         delete doner;

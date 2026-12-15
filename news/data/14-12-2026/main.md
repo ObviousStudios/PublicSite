@@ -1,14 +1,4 @@
-[[To Burn On]]
-
-### This article contains
-- Information about branding.
-- Information about the website.
-- Information about privacy.
-- Information about an upcoming game.
-- Information about an in development tool.
-- Information about our social medias.
-
-Please read on to stay informed!
+[[News blues dues.]]
 
 # BREAKING!
 ## Obvious Studios HAS REBRANDED!
@@ -89,35 +79,12 @@ These new themes include
 - Pink (Pink)
 - Maroon (Maroon)
 
-### Arderephobia Rekindled
-We would like to present to you a game that has been in development for a little over a year now. Arderephobia Rekindled.
+# One final personal message
+## Hello
+## It's been a while hasn't it?
+So we've updated the website, and as of now I (Alex) have elected to move from our private WIP web server to this easily deployable version to make sure our website looks nice for newcomers. 
 
-[A video](https://youtu.be/nWNr7v4T35I)
+So welcome!
 
-Arderephobia Rekindled is a Roguelike set in the Historpascendi, what that is? 
-
-Well we aren't people who spoil a good story are we? Once the game comes out that is for you to figure out!  Though for a simple Synopsis go to the game's page on the website!
-
-Also compared to the original Arderephobia which ran on a modified version of Scratch the Rekindled is a complete from the ground remake build on Godot! This also means that it has robust modding support! We can't wait to see what you make when it comes out!
-
-#### Wait what about USAOC : PERFECTION
-As it turns out USAOC : PERFECTION was too expansive for our budget. So we scaled back a bit, though not in quality! trust me Arderephobia hasn't been in development for so long just because we are experimenting. Even though that is part of it.
-
-### Artimus
-I know you Artimus/Coffee users are ready for updates and thankfully once this blog post is out, updates and development shall resume. They may take a week or so to get pushes back and running at full speed again though. Don't worry, we haven't forgotten about our woodland friends.
-
-### Social Media
-
-#### General
-Our profile picture on every site has changed to the new logo, which also has a little pixelated Tarimisu in the middle.
-
-#### Youtube/TikTok
-If we have at least more than 3 unread emails in our inbox that you allow us to show in an video we can start doing video Q&A's answering your questions or even just giving some fun facts.
-
-#### Discord
-We have a honeypot in our server to prevent spam bots now. That is all.
-
-#### Twitter/BlueSky
-We now have a BlueSky due to Twitter not getting any better with it's bots. Which for some reason have also flooded our Twitter inbox aswell. Important posts will be shared between both accounts though so no need to fret if you don't have one or the other.
-
-Though in all reality we would prefer if you put your questions or inqueries in our official email inbox!
+## What about older articles?
+I plan to get older articles ported to this new site, though I will have to manually convert them from HTML to markdown so that it can properly display in this format.
