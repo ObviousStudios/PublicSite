@@ -88,3 +88,9 @@ So welcome!
 
 ## What about older articles?
 I plan to get older articles ported to this new site, though I will have to manually convert them from HTML to markdown so that it can properly display in this format.
+
+## What happened to the email?
+It still exists, but we are planning to move to our own email system. To make our emails look cooler. So for now contact us on social media instead.
+
+## So what now?
+Well work on Arderephobia Rekindled continues. And this new site will also slowly recieve new updates so stay tuned.

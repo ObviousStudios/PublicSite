@@ -1,0 +1,1 @@
+A remake of the original dungeonite, a rather small and slightly addictive roguelike, with a larger code limit and more features.
