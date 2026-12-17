@@ -1,4 +1,19 @@
 {
+    //Check for mobile users, since we don't want to interfere with their browsing
+    const mobileAgents = [
+        "Android",
+        "webOS",
+        "iPhone",
+        "iPad",
+        "iPod",
+        "BlackBerry",
+        "Windows Phone",
+    ]
+    
+    let isMobile = mobileAgents.some((checker) => navigator.userAgent.includes(checker));
+    //Chrome OS may sometimes identify as android, add a check
+    if (navigator.userAgent.includes("CrOS")) isMobile = false;
+
     const specialSpawning = [
         //Tarimisu
         () => {
@@ -176,13 +191,16 @@
             document.body.appendChild(this.sprite);
 
             this.sprite.addEventListener("pointerdown", (event) => {
-                event.preventDefault();
-                event.stopPropagation();
+                //Stop mobile from getting stuck
+                if (!isMobile) {
+                    event.preventDefault();
+                    event.stopPropagation();
 
-                this.state = "held";
-                mouse.down = true;
+                    this.state = "held";
+                    mouse.down = true;
 
-                mouse.heldCount++;
+                    mouse.heldCount++;
+                }
 
                 if (this.timeSinceLastPet > 1) this.thatOneVariableThatTracksHowManyTimesYouPetThem = 0;
 
@@ -205,14 +223,39 @@
         states = {
             //If we are just walking around;
             "grounded": (delta) => {
-                let distance = Math.sqrt(
-                    Math.pow(this.x - mouse.x, 2) + 
-                    Math.pow(this.y - mouse.y, 2)
-                );
+                let cx = mouse.x;
+                let cy = mouse.y;
 
+                if (isMobile) {
+                    cx = (window.innerWidth / scale) - 32;
+                    cy = (((window.innerHeight / 2) + scrollY) / scale) - 8;
+                }
+
+                let distance = Math.sqrt(
+                    Math.pow(this.x - cx, 2) + 
+                    Math.pow(this.y - cy, 2)
+                );
+                
                 if (distance >= 30) {
-                    this.tx = mouse.x;
-                    this.ty = mouse.y;
+                    //If we are on mobile conglomerate at scroll position, otherwise go to cursor.
+                    if (isMobile) {
+                        let distanceFromCenter = Math.sqrt(
+                            Math.pow(this.tx - cx, 2) + 
+                            Math.pow(this.ty - cy, 2)
+                        );
+
+                        if (distanceFromCenter > 10) {
+                            this.tx = cx;
+                            this.ty = cy;
+                            
+                            this.tx += (Math.random() - 0.5) * 32;
+                            this.ty += (Math.random() - 0.5) * 32;
+                        }
+                    }
+                    else {
+                        this.tx = cx;
+                        this.ty = cy;
+                    }
                 }
 
                 //Move Tarimisu

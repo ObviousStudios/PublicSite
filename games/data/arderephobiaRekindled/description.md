@@ -1,7 +1,7 @@
 A game about a flame, a cat, and creatures beyond comprehension.
 
 # Who am I?
-You are Subject 36 a creation thrown into the ***Historiapascendi***, a "structure" made up of various floors with a core at it's center. Provided only with a familiar and a small guiding light will you be able to traverse ***80 floors*** and destroy the core of this abominable creation?
+You are Subject 36 a creature thrown into the ***Historiapascendi***, a "structure" made up of various floors with a core at it's center. Provided only with a familiar and a small guiding light will you be able to traverse ***80 floors*** and destroy the core of this abominable creation?
 
 # A remaster worth playing
 A remaster of the original Arderephobia, a game made for the GMTK 2024 game jam. With the remaster comes various improvements to performance, gameplay, controls, and even enviornments!
