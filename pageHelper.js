@@ -122,6 +122,25 @@
             OSWEB.loadTheme(themeList[(id + 1) % themeList.length]);
         }
         updateThemeButtonIcon();
+
+        //Then get the home button
+        const homeButton = document.getElementById("headerHomeButton");
+
+        //Kill home button if it's useless
+        if (location.href == elementRoot || location.href == elementRoot + "/")
+            homeButton.parentElement.removeChild(homeButton);
+        //Otherwise go home when clicked :D, oh and add a fancy icon
+        else {
+            fetch(`${elementRoot}/images/home.svg`).then(res => res.text()).then(svg => {
+                homeButton.innerHTML = svg;
+                if (homeButton.children.length == 1) {
+                    homeButton.children[0].style.width = "100%";
+                    homeButton.children[0].style.height = "100%";
+                }
+            });
+            
+            homeButton.onclick = () => { location.href = elementRoot; }
+        }
     });
 
     //Make loading not flashing

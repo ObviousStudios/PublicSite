@@ -99,6 +99,15 @@
     min-width: 80vmin; min-height: 80vmin;
 }
 
+/* Make stuff look better based on community feedback 
+I (obviousalexc) felt as if not centering everything felt nice,
+but having some padding on P felt nice. Heh... p*/
+#description { text-align: left;}
+#description > p:has(img)  { text-align: center;}
+#description > p { padding-left: 1em; padding-right: 1em; }
+#description > ul { margin: 0 1.5em; }
+
+
 @keyframes fadeIn {
     0% {
         opacity: 0%;

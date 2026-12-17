@@ -8,3 +8,11 @@ img {
     border: 2px solid var(--text-1);
     border-radius: 8px;
 }
+
+/* Make stuff look better based on community feedback 
+I (obviousalexc) felt as if not centering everything felt nice,
+but having some padding on P felt nice. Heh... p*/
+#article { text-align: left;}
+#article > p:has(img)  { text-align: center;}
+#article > p{ padding-left: 1em; padding-right: 1em; }
+#article > ul { margin: 0 1.5em; }
