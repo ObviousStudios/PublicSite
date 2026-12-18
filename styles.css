@@ -1,5 +1,8 @@
 /* Elements */
 body {
+    --logo-1: var(--text-1);
+    --logo-2: var(--logo-1);
+
     --header-height: 2.5em;
     background: linear-gradient(to right, var(--background-2) 0%, var(--background-3) 30%, var(--background-3) 70%, var(--background-2) 100%);
     color: var(--text-1);

@@ -6,3 +6,4 @@ copper
 sigil
 pink
 maroon
+kringle

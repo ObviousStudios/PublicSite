@@ -55,7 +55,7 @@
     let currentTheme;
     OSWEB.loadTheme = (themeID) => {
         fetch(`${elementRoot}/themes/${themeID}.css`).then(res => res.text()).then(css => {
-            theme.innerHTML = css;
+            theme.innerHTML = css.replaceAll("[WEB-ORIGIN]://", `${elementRoot}/`);
             
             currentTheme = themeID;
             OSWEB.currentTheme = themeID;

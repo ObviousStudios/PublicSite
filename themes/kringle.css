@@ -1,0 +1,47 @@
+body {
+    background: url([WEB-ORIGIN]://themes/images/snow.gif);
+    background-size: 128px 256px;
+    background-position: 0% 0%;
+    background-repeat: repeat;
+
+
+    --background-1: #171819;
+    --background-2: #1d2124;
+    --background-3: #1d2225;
+
+    --text-1: #ff9a9a;
+    --text-2: #ff6c6c;
+    --text-3: #ff6c6c99;
+
+    --link: #b4ffb2;
+    --link-hover: #5fff59;
+    --link-click: #faffe0;
+    --link-visited: #b4ffb2;
+
+    --logo-1: var(--link-hover);
+    --logo-2: var(--text-1);
+
+    --invalid: #ff9075;
+
+    --dark-1: var(--background-1);
+    --dark-2: var(--background-3);
+    --light-1: var(--text-1);
+    --light-2: var(--text-2);
+
+    --color-blend-mode: multiply;
+
+    --person-icon-blend-mode: difference;
+    --person-icon-filter: invert(100%) blur(0px);
+}
+
+/* Christmas-ify the logo */
+.logoBig {
+    background: url([WEB-ORIGIN]://themes/images/snow.gif);
+    background-size: 128px 256px;
+    background-position: 0% 0%;
+    background-repeat: repeat;
+
+    border-radius: 50%;
+
+    filter: drop-shadow(0px 0px 8px var(--background-1));
+}

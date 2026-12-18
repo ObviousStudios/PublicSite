@@ -38,7 +38,7 @@
     }
 
     OSWEB.addUpdater((delta) => {
-        logoGL.fillStyle = getComputedStyle(document.body).getPropertyValue("--text-1");
+        logoGL.fillStyle = getComputedStyle(document.body).getPropertyValue("--logo-1");
         logoGL.strokeStyle = logoGL.strokeStyle;
 
         //Move the logo stuff
@@ -72,6 +72,9 @@
 
         logoGL.globalCompositeOperation = "source-in";
         logoGL.fillRect(0, 0, logo.width, logo.height);
+
+        //Draw the snakes with logo-2
+        logoGL.fillStyle = getComputedStyle(document.body).getPropertyValue("--logo-2");
 
         logoGL.globalCompositeOperation = "source-over"
         drawPath(25, 175, timer / 4,     (Math.abs(Math.sin(timer / 50)) + 0.5) * 75, 0.02, 1.05);
