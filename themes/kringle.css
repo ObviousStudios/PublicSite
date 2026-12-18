@@ -35,8 +35,10 @@ body {
 }
 
 section {
-    background: #00000059;
-    backdrop-filter: blur(4px);
+    background: #00000079;
+    backdrop-filter: saturate(0%) blur(4px) brightness(800%) contrast(150%);
+
+    filter: drop-shadow(0px 0px 24px #000000);
 }
 
 /* Christmas-ify the logo */
