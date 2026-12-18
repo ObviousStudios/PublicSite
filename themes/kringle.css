@@ -34,6 +34,11 @@ body {
     --person-icon-filter: invert(100%) blur(0px);
 }
 
+section {
+    background: #00000059;
+    backdrop-filter: blur(4px);
+}
+
 /* Christmas-ify the logo */
 .logoBig {
     background: url([WEB-ORIGIN]://themes/images/snow.gif);
