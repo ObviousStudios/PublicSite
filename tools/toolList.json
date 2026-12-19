@@ -1,4 +1,5 @@
 [
     { "name": "Artimus", "intName": "artimus", "link": "https://artimus.obviousstudios.dev" },
-    { "name": "SB3DIT", "intName": "sb3dit", "link": "https://david-orangemoon.github.io/SB3DIT/" }
+    { "name": "SB3DIT", "intName": "sb3dit", "link": "https://david-orangemoon.github.io/SB3DIT/" },
+    { "name": "Translation Tools", "intName": "translation", "link": "https://translation.obviousstudios.dev" }
 ]
