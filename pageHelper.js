@@ -46,6 +46,14 @@
     let themeList = [ "light", "dark" ];
     fetch(`${elementRoot}/themes/list.txt`).then(res => res.text()).then(text => {
         themeList = text.split("\n");
+
+        //Holiday specific themes
+        const date = new Date(Date.now());
+
+        switch (date.getMonth()) {
+            case 9: { themeList.push("hallows"); break; }
+            case 11: { themeList.push("kringle"); break; }
+        }
     })
 
     //Now for our theme helper.
@@ -84,7 +92,12 @@
         if (themeButton) {
             fetch(`${elementRoot}/themes/${localStorage.getItem("theme")}.svg`).then(res => res.text()).then(svg => {
                 themeButton.innerHTML = svg;
-                if (themeButton.children.length == 1) themeButton.children[0].style.width = "100%";
+
+                //SCALE PROPERLY
+                if (themeButton.children.length == 1) {
+                    themeButton.children[0].style.width = "100%";
+                    themeButton.children[0].style.height = "100%";
+                }
             })
         }
     }

@@ -1,0 +1,44 @@
+body {
+    background: url([WEB-ORIGIN]://themes/images/pumpkin.gif);
+    background-size: 128px 128px;
+    background-position: 0px calc(20px * var(--timer));
+    background-repeat: repeat;
+
+    --background-1: #27091e;
+    --background-2: #310a25;
+    --background-3: #4b2617;
+
+    --text-1: #d899ff;
+    --text-2: #c66bff;
+    --text-3: #c66bff99;
+
+    --link: #ffa946;
+    --link-hover: #f38039;
+    --link-click: #f84c39;
+    --link-visited: #ffa946;
+
+    --logo-1: #dca14e;
+    --logo-2: #aa6aca;
+
+    --invalid: #ff9075;
+
+    --dark-1: var(--background-3);
+    --dark-2: var(--link-hover);
+    --light-1: var(--text-1);
+    --light-2: var(--text-2);
+
+    --color-blend-mode: multiply;
+
+    --person-icon-blend-mode: difference;
+    --person-icon-filter: invert(100%) blur(0px);
+}
+
+section {
+    background: linear-gradient(0deg, #00000099, #00000099), url([WEB-ORIGIN]://themes/images/pumpkin.gif);
+    background-size: 128px 128px;
+    background-position: 0px calc(-5px * var(--timer));
+    background-repeat: repeat;
+}
+
+.stuffGrid > a:hover { color: var(--light-1); }
+.logoBig { filter: drop-shadow(0px 0px 16px var(--logo-1)); }
